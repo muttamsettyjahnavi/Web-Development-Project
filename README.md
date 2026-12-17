@@ -1,7 +1,7 @@
 # Web-development-Mini-Project
 
 
-**Name** : *Muttamsetty Jahnavi* 
+**Name** : *Muttamsetty.Jahnavi* 
 
 **Branch** : *CSM*
 
