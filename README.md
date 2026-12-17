@@ -1,10 +1,15 @@
-# Web-development-Mini-Project.py
-Name:Muttamsetty Jahnavi. 
-Branch:CSM
-Section:2
-Roll.No:26000961
-Project Name: Startup Landing Page Design. 
+# Web-development-Mini-Project
 
-Technology Used:
-HTML
-CSS
+
+**Name** : *Muttamsetty Jahnavi* 
+
+**Branch** : *CSM*
+
+**Section** : *2*
+
+**Roll No** : *26000961*
+
+**Project Name** : *Startup Landing Page Design* 
+
+
+**Technology Used** : *HTML*  , *CSS*
